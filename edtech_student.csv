@@ -1,0 +1,506 @@
+student_id,student_name,gender,city,enrollment_date,course,batch_type,total_sessions,sessions_attended,avg_quiz_score,assignment_score,project_score,final_rating,learning_hours,placement_status,feedback_score,attendance_pct,salary_offered
+1001,Student_1,Male,Hyderabad,2024-11-25,Generative AI,Weekday,120,108,59,96,66,3.7,6,Placed,7,90.0,738963.0
+1002,Student_2,Female,Hyderabad,2024-09-29,AI & ML,Weekday,120,110,57,93,83,4.5,33,Not Placed,8,91.67,
+1003,Student_3,Male,Pune,2024-12-05,Data Science,Weekday,120,73,49,72,73,3.6,8,Placed,5,60.83,501904.0
+1004,Student_4,Male,Delhi,2024-03-09,AI & ML,Weekend,120,71,64,91,81,2.7,5,Not Placed,8,59.17,
+1005,Student_5,Male,Mumbai,2024-02-03,Generative AI,Weekday,120,101,41,55,50,2.1,23,Placed,9,84.17,970105.0
+1006,Student_6,Female,Pune,2024-09-18,Generative AI,Weekend,120,79,64,98,57,2.6,30,Placed,6,65.83,305730.0
+1007,Student_7,Male,Mumbai,2024-02-22,Data Analytics,Weekend,120,112,93,89,94,3.2,29,Placed,6,93.33,707137.0
+1008,Student_8,Male,Chennai,2024-07-23,Data Science,Weekend,120,109,72,77,72,4.3,14,Placed,6,90.83,1053790.0
+1009,Student_9,Male,Mumbai,2024-05-05,AI & ML,Weekend,120,83,75,61,96,2.6,19,Placed,8,69.17,502210.0
+1010,Student_10,Female,Delhi,2024-08-22,Data Analytics,Weekday,120,118,70,50,89,4.2,26,Not Placed,8,98.33,
+1011,Student_11,Male,Chennai,2024-02-12,Data Science,Weekday,120,102,53,48,61,4.6,25,Not Placed,7,85.0,
+1012,Student_12,Male,Mumbai,2024-08-27,Data Analytics,Weekend,120,93,40,64,61,3.4,26,Placed,6,77.5,951084.0
+1013,Student_13,Male,Chennai,2024-04-20,Generative AI,Weekend,120,84,85,92,95,,38,Placed,7,70.0,1167965.0
+1014,Student_14,Male,Mumbai,2024-09-05,Data Science,Weekday,120,109,55,91,96,3.7,34,Placed,6,90.83,645430.0
+1015,Student_15,Female,Delhi,2024-05-30,Data Analytics,Weekend,120,88,93,71,64,3.9,29,Placed,7,73.33,1128411.0
+1016,Student_16,Male,Mumbai,2024-07-01,Data Analytics,Weekday,120,116,85,59,90,3.6,32,Not Placed,7,96.67,
+1017,Student_17,Female,Mumbai,2024-12-01,AI & ML,Weekend,120,98,91,50,68,3.4,5,Not Placed,9,81.67,
+1018,Student_18,Female,Mumbai,2024-04-04,Data Analytics,Weekday,120,90,42,91,75,,8,Placed,7,75.0,1191407.0
+1019,Student_19,Female,Pune,2024-01-08,Data Science,Weekend,120,115,74,58,78,2.9,11,Placed,8,95.83,1000399.0
+1020,Student_20,Male,Pune,2024-12-25,Data Science,Weekend,120,106,80,55,71,2.9,13,Placed,7,88.33,820610.0
+1021,Student_21,Female,Pune,2024-07-02,AI & ML,Weekday,120,102,45,83,89,3.7,23,Not Placed,6,85.0,
+1022,Student_22,Male,Delhi,2024-10-07,Data Science,Weekend,120,109,64,53,70,2.4,5,Placed,7,90.83,1095308.0
+1023,Student_23,Female,Chennai,2024-07-13,Generative AI,Weekend,120,82,52,70,87,4.8,14,Not Placed,5,68.33,
+1024,Student_24,Female,Hyderabad,2024-12-17,Data Science,Weekday,120,103,92,60,69,4.2,13,Not Placed,6,85.83,
+1025,Student_25,Female,Mumbai,2024-07-13,Data Science,Weekend,120,97,73,49,78,3.2,36,Placed,5,80.83,494795.0
+1026,Student_26,Female,Mumbai,2024-06-03,Data Analytics,Weekday,120,79,47,96,53,2.5,36,Not Placed,6,65.83,
+1027,Student_27,Female,Delhi,2024-04-02,Data Analytics,Weekday,120,82,60,54,56,4.6,10,Placed,8,68.33,533462.0
+1028,Student_28,Female,Mumbai,2024-06-08,Data Science,Weekend,120,104,73,94,77,4.5,21,Not Placed,8,86.67,
+1029,Student_29,Female,Pune,2024-03-01,AI & ML,Weekend,120,111,43,47,77,4.2,14,Placed,8,92.5,1188916.0
+1030,Student_30,Female,Hyderabad,2024-05-01,Data Analytics,Weekend,120,75,64,57,53,2.8,31,Placed,5,62.5,555719.0
+1031,Student_31,Male,Bangalore,2024-02-20,AI & ML,Weekend,120,109,54,87,71,3.2,39,Not Placed,9,90.83,
+1032,Student_32,Male,Mumbai,2024-10-03,Data Science,Weekend,120,101,43,93,61,2.3,25,Not Placed,6,84.17,
+1033,Student_33,Female,Pune,2024-01-05,Data Science,Weekend,120,119,84,74,94,2.6,29,Not Placed,8,99.17,
+1034,Student_34,Female,Bangalore,2024-04-01,Generative AI,Weekend,120,114,99,98,52,4.3,32,Placed,6,95.0,572448.0
+1035,Student_35,Female,Hyderabad,2024-06-18,Data Analytics,Weekday,120,67,51,89,71,4.1,19,Not Placed,5,55.83,
+1036,Student_36,Male,Bangalore,2024-11-12,Data Science,Weekend,120,109,71,50,93,3.8,8,Placed,9,90.83,710226.0
+1037,Student_37,Female,Pune,2024-01-22,Generative AI,Weekday,120,80,71,61,51,4.7,33,Not Placed,5,66.67,
+1038,Student_38,Male,Chennai,2024-11-21,Data Analytics,Weekend,120,60,67,89,73,3.7,13,Placed,6,50.0,1016118.0
+1039,Student_39,Male,Chennai,2024-01-01,Data Science,Weekend,120,114,52,95,83,3.4,31,Not Placed,9,95.0,
+1040,Student_40,Male,Bangalore,2024-05-12,Data Science,Weekday,120,67,70,97,76,3.0,30,Not Placed,9,55.83,
+1041,Student_41,Male,Delhi,2024-08-20,Data Analytics,Weekend,120,88,53,63,90,4.8,23,Not Placed,5,73.33,
+1042,Student_42,Male,Bangalore,2024-01-12,Data Analytics,Weekend,120,91,59,86,50,2.2,32,Placed,8,75.83,956735.0
+1043,Student_43,Female,Mumbai,2024-12-11,Data Analytics,Weekday,120,97,57,79,57,4.8,21,Placed,6,80.83,923773.0
+1044,Student_44,Female,Mumbai,2024-02-15,Data Science,Weekend,120,64,68,90,72,4.5,24,Not Placed,7,53.33,
+1045,Student_45,Female,Chennai,2024-02-03,Data Science,Weekend,120,106,99,70,87,2.4,27,Placed,7,88.33,431562.0
+1046,Student_46,Female,Delhi,2024-03-18,Generative AI,Weekend,120,81,45,95,55,3.7,36,Not Placed,5,67.5,
+1047,Student_47,Female,Pune,2024-08-05,AI & ML,Weekday,120,106,71,49,71,4.6,37,Placed,6,88.33,961334.0
+1048,Student_48,Male,Mumbai,2024-10-27,Data Analytics,Weekend,120,93,68,73,74,3.7,9,Placed,6,77.5,942510.0
+1049,Student_49,Female,Chennai,2024-03-13,Data Science,Weekend,120,60,82,81,67,4.7,38,Not Placed,5,50.0,
+1050,Student_50,Female,Hyderabad,2024-10-08,Data Science,Weekend,120,114,41,64,66,4.8,15,Placed,6,95.0,908148.0
+1051,Student_51,Male,Chennai,2024-09-05,Data Analytics,Weekend,120,114,99,93,61,3.3,7,Placed,8,95.0,558360.0
+1052,Student_52,Female,Mumbai,2024-02-16,AI & ML,Weekday,120,85,62,65,55,3.1,37,Placed,5,70.83,659014.0
+1053,Student_53,Male,Mumbai,2024-04-30,Data Analytics,Weekday,120,102,58,54,75,4.8,15,Placed,8,85.0,321398.0
+1054,Student_54,Female,Chennai,2024-08-01,AI & ML,Weekend,120,69,70,49,76,4.0,20,Not Placed,6,57.5,
+1055,Student_55,Male,Pune,2024-08-26,Data Science,Weekend,120,89,90,80,57,2.3,22,Placed,5,74.17,928177.0
+1056,Student_56,Female,Bangalore,2024-02-25,AI & ML,Weekday,120,109,44,50,68,,34,Not Placed,6,90.83,
+1057,Student_57,Female,Mumbai,2024-12-15,Generative AI,Weekday,120,77,58,70,91,3.7,14,Not Placed,5,64.17,
+1058,Student_58,Male,Chennai,2024-04-16,Data Science,Weekend,120,76,73,48,50,4.8,22,Placed,6,63.33,755982.0
+1059,Student_59,Male,Chennai,2024-11-14,Generative AI,Weekday,120,85,49,83,78,4.5,23,Not Placed,8,70.83,
+1060,Student_60,Male,Delhi,2024-02-17,Data Analytics,Weekend,120,67,64,83,94,4.0,17,Placed,8,55.83,927122.0
+1061,Student_61,Male,Bangalore,2024-03-01,Data Analytics,Weekday,120,106,41,94,98,2.4,7,Placed,6,88.33,710281.0
+1062,Student_62,Male,Hyderabad,2024-12-02,Data Analytics,Weekday,120,99,50,79,84,2.8,14,Not Placed,5,82.5,
+1063,Student_63,Male,Pune,2024-01-26,AI & ML,Weekday,120,108,89,45,89,4.6,5,Placed,7,90.0,1087505.0
+1064,Student_64,Male,Hyderabad,2024-10-18,Data Science,Weekday,120,71,70,68,63,2.5,31,Placed,8,59.17,739727.0
+1065,Student_65,Male,Bangalore,2024-09-13,Data Analytics,Weekend,120,86,95,80,84,2.8,12,Placed,8,71.67,1039667.0
+1066,Student_66,Female,Bangalore,2024-01-08,Data Analytics,Weekday,120,67,54,50,97,2.4,21,Placed,7,55.83,818490.0
+1067,Student_67,Female,Bangalore,2024-04-22,Data Science,Weekday,120,84,48,85,94,4.0,13,Placed,6,70.0,1056357.0
+1068,Student_68,Male,Hyderabad,2024-12-20,Data Analytics,Weekend,120,105,62,98,69,4.8,10,Not Placed,5,87.5,
+1069,Student_69,Female,Bangalore,2024-09-09,Generative AI,Weekday,120,63,58,90,98,2.8,29,Placed,6,52.5,763092.0
+1070,Student_70,Female,Chennai,2024-06-28,Data Science,Weekday,120,92,48,88,62,,32,Placed,9,76.67,334924.0
+1071,Student_71,Female,Hyderabad,2024-07-25,Data Science,Weekend,120,60,74,75,87,3.9,37,Placed,8,50.0,512792.0
+1072,Student_72,Female,Bangalore,2024-10-29,Data Science,Weekday,120,78,60,64,98,5.0,13,Placed,9,65.0,733950.0
+1073,Student_73,Male,Chennai,2024-05-06,Generative AI,Weekend,120,90,48,68,95,2.3,22,Placed,8,75.0,1154548.0
+1074,Student_74,Female,Delhi,2024-02-25,Data Science,Weekend,120,75,67,69,98,3.5,25,Placed,8,62.5,995385.0
+1075,Student_75,Male,Bangalore,2024-08-01,Generative AI,Weekend,120,73,85,80,57,3.2,6,Placed,9,60.83,302159.0
+1076,Student_76,Female,Hyderabad,2024-01-14,Data Science,Weekend,120,112,90,65,92,4.6,19,Placed,9,93.33,873228.0
+1077,Student_77,Female,Mumbai,2024-01-28,AI & ML,Weekday,120,107,46,74,69,3.4,32,Placed,6,89.17,903724.0
+1078,Student_78,Female,Bangalore,2024-03-18,Data Analytics,Weekend,120,64,55,68,82,2.3,22,Placed,9,53.33,770192.0
+1079,Student_79,Male,Mumbai,2024-08-03,AI & ML,Weekday,120,100,55,88,75,,38,Not Placed,6,83.33,
+1080,Student_80,Female,Chennai,2024-12-30,Data Analytics,Weekday,120,85,99,86,88,4.3,26,Not Placed,6,70.83,
+1081,Student_81,Male,Delhi,2024-06-02,Generative AI,Weekday,120,87,72,74,70,2.0,15,Placed,6,72.5,740420.0
+1082,Student_82,Female,Pune,2024-01-14,AI & ML,Weekday,120,61,43,66,98,4.6,17,Not Placed,8,50.83,
+1083,Student_83,Male,Delhi,2024-07-05,Data Science,Weekday,120,109,43,72,91,2.6,8,Not Placed,8,90.83,
+1084,Student_84,Female,Bangalore,2024-11-07,Data Analytics,Weekday,120,65,78,51,92,3.7,26,Placed,9,54.17,891451.0
+1085,Student_85,Male,Mumbai,2024-01-07,Data Analytics,Weekday,120,68,79,79,90,3.2,11,Placed,8,56.67,1065328.0
+1086,Student_86,Male,Mumbai,2024-01-03,AI & ML,Weekday,120,92,56,99,58,4.2,28,Not Placed,9,76.67,
+1087,Student_87,Female,Hyderabad,2024-04-20,Generative AI,Weekday,120,100,76,72,73,,8,Not Placed,8,83.33,
+1088,Student_88,Male,Mumbai,2024-08-25,AI & ML,Weekday,120,84,78,58,86,4.6,32,Placed,5,70.0,875425.0
+1089,Student_89,Female,Hyderabad,2024-12-28,Generative AI,Weekend,120,107,99,54,98,4.2,19,Not Placed,5,89.17,
+1090,Student_90,Female,Chennai,2024-08-26,Generative AI,Weekend,120,72,91,60,90,3.9,5,Placed,9,60.0,1147929.0
+1091,Student_91,Female,Pune,2024-09-30,Data Analytics,Weekend,120,68,68,60,66,4.4,7,Not Placed,8,56.67,
+1092,Student_92,Female,Bangalore,2024-10-20,AI & ML,Weekday,120,112,91,98,73,4.3,18,Not Placed,8,93.33,
+1093,Student_93,Female,Hyderabad,2024-08-14,AI & ML,Weekend,120,72,75,75,70,2.1,5,Placed,6,60.0,540970.0
+1094,Student_94,Female,Pune,2024-01-15,Generative AI,Weekend,120,90,99,86,88,3.2,25,Not Placed,7,75.0,
+1095,Student_95,Female,Mumbai,2024-07-10,AI & ML,Weekend,120,100,77,69,90,4.8,33,Placed,9,83.33,300901.0
+1096,Student_96,Female,Mumbai,2024-04-28,Data Science,Weekday,120,70,78,57,88,2.4,9,Not Placed,7,58.33,
+1097,Student_97,Female,Pune,2024-01-28,Data Science,Weekday,120,63,89,50,62,4.2,14,Not Placed,7,52.5,
+1098,Student_98,Female,Mumbai,2024-07-20,AI & ML,Weekday,120,93,76,88,60,4.9,32,Placed,9,77.5,776813.0
+1099,Student_99,Female,Chennai,2024-02-08,AI & ML,Weekday,120,97,91,53,95,2.2,25,Placed,8,80.83,1089313.0
+1100,Student_100,Male,Chennai,2024-09-29,Generative AI,Weekend,120,105,74,89,68,4.0,11,Placed,9,87.5,592007.0
+1101,Student_101,Male,Pune,2024-08-18,Data Science,Weekend,120,63,46,80,60,3.4,7,Not Placed,7,52.5,
+1102,Student_102,Female,Hyderabad,2024-03-26,Data Science,Weekend,120,97,66,87,62,3.7,24,Placed,8,80.83,698838.0
+1103,Student_103,Female,Hyderabad,2024-05-05,Data Analytics,Weekend,120,78,67,64,95,2.3,23,Not Placed,5,65.0,
+1104,Student_104,Female,Pune,2024-10-26,Generative AI,Weekday,120,65,61,62,94,2.1,39,Placed,9,54.17,776384.0
+1105,Student_105,Female,Hyderabad,2024-01-25,Data Analytics,Weekday,120,93,53,87,50,4.0,8,Placed,9,77.5,787063.0
+1106,Student_106,Female,Hyderabad,2024-05-24,Data Science,Weekday,120,77,46,65,89,4.5,9,Placed,8,64.17,1026546.0
+1107,Student_107,Female,Chennai,2024-01-13,Generative AI,Weekend,120,72,76,48,93,4.3,5,Not Placed,5,60.0,
+1108,Student_108,Female,Hyderabad,2024-07-30,AI & ML,Weekday,120,100,61,94,68,3.6,8,Not Placed,5,83.33,
+1109,Student_109,Female,Delhi,2024-01-25,Generative AI,Weekday,120,82,44,77,61,2.3,16,Not Placed,8,68.33,
+1110,Student_110,Male,Bangalore,2024-03-08,AI & ML,Weekend,120,78,94,71,57,4.1,31,Not Placed,6,65.0,
+1111,Student_111,Female,Mumbai,2024-03-07,AI & ML,Weekend,120,104,41,51,57,2.7,27,Not Placed,9,86.67,
+1112,Student_112,Male,Delhi,2024-08-20,Generative AI,Weekday,120,70,66,50,94,4.7,29,Placed,9,58.33,887500.0
+1113,Student_113,Female,Hyderabad,2024-04-18,AI & ML,Weekday,120,60,60,59,61,,25,Placed,7,50.0,1136642.0
+1114,Student_114,Female,Chennai,2024-05-25,Data Analytics,Weekday,120,83,93,62,97,4.1,28,Placed,8,69.17,687773.0
+1115,Student_115,Male,Pune,2024-04-20,Data Science,Weekday,120,113,77,76,82,4.8,29,Not Placed,7,94.17,
+1116,Student_116,Female,Hyderabad,2024-08-15,AI & ML,Weekday,120,66,54,55,94,2.1,36,Not Placed,7,55.0,
+1117,Student_117,Male,Chennai,2024-04-20,Data Analytics,Weekday,120,84,60,64,75,4.2,36,Placed,5,70.0,744844.0
+1118,Student_118,Female,Bangalore,2024-02-03,AI & ML,Weekend,120,80,49,68,88,3.0,9,Not Placed,9,66.67,
+1119,Student_119,Female,Hyderabad,2024-04-20,Data Science,Weekend,120,74,62,59,77,4.7,20,Not Placed,7,61.67,
+1120,Student_120,Male,Pune,2024-09-20,Data Analytics,Weekend,120,60,97,92,54,2.8,37,Placed,5,50.0,786525.0
+1121,Student_121,Female,Chennai,2024-08-23,Data Science,Weekday,120,71,95,51,57,4.2,25,Placed,8,59.17,1171905.0
+1122,Student_122,Male,Chennai,2024-03-23,Data Science,Weekend,120,117,78,65,74,4.6,13,Placed,7,97.5,443704.0
+1123,Student_123,Female,Chennai,2024-02-11,Data Analytics,Weekday,120,66,44,86,76,2.1,10,Placed,9,55.0,985967.0
+1124,Student_124,Male,Bangalore,2024-04-10,Data Analytics,Weekday,120,74,40,70,95,3.2,39,Not Placed,7,61.67,
+1125,Student_125,Male,Hyderabad,2024-01-06,Data Analytics,Weekend,120,80,52,88,72,4.3,26,Placed,8,66.67,365756.0
+1126,Student_126,Female,Bangalore,2024-06-28,Generative AI,Weekday,120,78,60,58,79,3.4,9,Placed,7,65.0,740210.0
+1127,Student_127,Female,Mumbai,2024-10-08,Data Analytics,Weekday,120,119,65,81,94,2.8,27,Not Placed,9,99.17,
+1128,Student_128,Male,Mumbai,2024-11-15,Data Analytics,Weekend,120,88,89,65,96,2.7,21,Not Placed,5,73.33,
+1129,Student_129,Female,Hyderabad,2024-08-13,Data Analytics,Weekend,120,84,84,62,72,2.4,16,Not Placed,9,70.0,
+1130,Student_130,Female,Bangalore,2024-11-10,Data Analytics,Weekend,120,92,60,49,98,4.6,27,Placed,5,76.67,700565.0
+1131,Student_131,Female,Pune,2024-12-30,AI & ML,Weekday,120,108,92,47,96,3.7,20,Placed,6,90.0,1157586.0
+1132,Student_132,Male,Chennai,2024-08-16,Generative AI,Weekend,120,91,57,67,69,2.2,7,Not Placed,9,75.83,
+1133,Student_133,Male,Chennai,2024-10-15,Data Science,Weekend,120,108,76,70,67,3.1,34,Placed,9,90.0,735840.0
+1134,Student_134,Male,Hyderabad,2024-05-29,Data Analytics,Weekday,120,94,84,81,67,3.1,26,Placed,8,78.33,421897.0
+1135,Student_135,Male,Mumbai,2024-10-03,AI & ML,Weekend,120,103,71,68,51,2.5,13,Placed,7,85.83,820082.0
+1136,Student_136,Male,Mumbai,2024-07-16,AI & ML,Weekend,120,97,75,93,53,3.3,33,Placed,5,80.83,599488.0
+1137,Student_137,Male,Chennai,2024-03-10,AI & ML,Weekend,120,85,56,63,79,3.0,27,Placed,5,70.83,383791.0
+1138,Student_138,Male,Hyderabad,2024-04-21,Data Science,Weekday,120,70,74,95,82,3.0,17,Placed,8,58.33,979659.0
+1139,Student_139,Male,Bangalore,2024-01-04,Data Analytics,Weekday,120,94,88,69,85,4.2,36,Placed,8,78.33,1003335.0
+1140,Student_140,Male,Mumbai,2024-12-15,Generative AI,Weekday,120,67,99,65,67,2.7,27,Placed,7,55.83,432534.0
+1141,Student_141,Female,Bangalore,2024-11-26,Generative AI,Weekday,120,105,50,56,86,3.9,21,Placed,7,87.5,381441.0
+1142,Student_142,Male,Mumbai,2024-11-13,AI & ML,Weekend,120,73,60,85,68,3.7,25,Placed,9,60.83,1176888.0
+1143,Student_143,Female,Mumbai,2024-12-15,Data Science,Weekday,120,69,91,77,96,3.7,6,Not Placed,6,57.5,
+1144,Student_144,Female,Delhi,2024-04-04,Data Science,Weekday,120,61,94,94,77,4.0,10,Placed,7,50.83,537612.0
+1145,Student_145,Female,Mumbai,2024-05-31,Data Science,Weekend,120,105,92,97,89,3.6,22,Placed,8,87.5,733797.0
+1146,Student_146,Male,Pune,2024-11-06,Generative AI,Weekend,120,68,65,48,69,,34,Placed,7,56.67,531444.0
+1147,Student_147,Male,Hyderabad,2024-05-16,AI & ML,Weekend,120,62,43,86,98,4.0,26,Placed,5,51.67,1100607.0
+1148,Student_148,Male,Hyderabad,2024-09-03,Data Analytics,Weekday,120,80,73,51,82,3.6,37,Placed,6,66.67,437263.0
+1149,Student_149,Male,Bangalore,2024-08-30,Generative AI,Weekday,120,85,91,66,61,4.5,34,Placed,9,70.83,645578.0
+1150,Student_150,Female,Mumbai,2024-01-31,AI & ML,Weekday,120,67,87,99,64,3.8,21,Not Placed,5,55.83,
+1151,Student_151,Male,Pune,2024-02-09,AI & ML,Weekend,120,107,99,77,90,2.9,36,Placed,5,89.17,1035518.0
+1152,Student_152,Male,Bangalore,2024-08-16,Data Analytics,Weekend,120,61,57,61,88,2.6,18,Placed,6,50.83,1152969.0
+1153,Student_153,Male,Delhi,2024-02-05,Data Analytics,Weekday,120,65,79,68,51,2.5,14,Not Placed,9,54.17,
+1154,Student_154,Male,Bangalore,2024-08-10,Data Analytics,Weekend,120,87,74,78,78,4.7,38,Placed,8,72.5,539608.0
+1155,Student_155,Male,Bangalore,2024-01-06,Data Science,Weekend,120,112,80,72,90,4.1,13,Placed,9,93.33,847571.0
+1156,Student_156,Female,Mumbai,2024-11-17,Data Analytics,Weekend,120,88,68,87,59,4.8,32,Placed,7,73.33,816369.0
+1157,Student_157,Male,Delhi,2024-08-07,AI & ML,Weekday,120,85,91,85,51,3.8,15,Not Placed,5,70.83,
+1158,Student_158,Female,Bangalore,2024-03-15,Data Analytics,Weekend,120,84,68,83,60,3.4,18,Placed,7,70.0,1179191.0
+1159,Student_159,Male,Pune,2024-01-04,AI & ML,Weekend,120,71,77,66,62,2.2,23,Placed,8,59.17,1014483.0
+1160,Student_160,Female,Pune,2024-11-30,Generative AI,Weekday,120,64,81,93,59,4.0,19,Placed,7,53.33,402780.0
+1161,Student_161,Male,Hyderabad,2024-05-13,Data Science,Weekday,120,93,60,61,63,3.7,32,Not Placed,9,77.5,
+1162,Student_162,Male,Delhi,2024-04-27,Generative AI,Weekend,120,107,81,78,67,5.0,28,Placed,7,89.17,742846.0
+1163,Student_163,Female,Delhi,2024-04-03,Generative AI,Weekend,120,96,52,50,58,2.7,12,Not Placed,8,80.0,
+1164,Student_164,Female,Hyderabad,2024-03-02,AI & ML,Weekday,120,74,88,90,88,3.6,13,Placed,8,61.67,300515.0
+1165,Student_165,Female,Bangalore,2024-07-12,Generative AI,Weekday,120,103,80,50,77,4.0,37,Not Placed,8,85.83,
+1166,Student_166,Male,Delhi,2024-11-30,AI & ML,Weekend,120,95,56,78,52,3.9,37,Not Placed,9,79.17,
+1167,Student_167,Female,Pune,2024-07-21,Data Analytics,Weekend,120,74,95,45,69,3.7,23,Placed,8,61.67,1053160.0
+1168,Student_168,Male,Pune,2024-01-26,Data Analytics,Weekend,120,102,48,54,55,4.3,7,Placed,5,85.0,1195596.0
+1169,Student_169,Male,Mumbai,2024-06-21,AI & ML,Weekend,120,107,80,65,76,2.6,14,Placed,8,89.17,608360.0
+1170,Student_170,Female,Delhi,2024-10-26,Data Analytics,Weekday,120,82,40,49,51,4.2,5,Placed,7,68.33,633977.0
+1171,Student_171,Female,Bangalore,2024-05-12,Data Science,Weekend,120,65,41,46,78,,33,Not Placed,7,54.17,
+1172,Student_172,Male,Hyderabad,2024-11-21,Generative AI,Weekend,120,105,99,66,87,4.7,38,Placed,7,87.5,852144.0
+1173,Student_173,Male,Hyderabad,2024-04-27,Data Science,Weekday,120,109,87,92,52,4.5,17,Placed,9,90.83,808175.0
+1174,Student_174,Female,Bangalore,2024-11-19,Generative AI,Weekend,120,103,68,46,65,2.9,5,Placed,7,85.83,373870.0
+1175,Student_175,Female,Chennai,2024-10-01,Data Analytics,Weekday,120,118,72,54,79,2.8,38,Not Placed,9,98.33,
+1176,Student_176,Female,Mumbai,2024-07-30,Data Science,Weekend,120,102,49,78,89,4.9,33,Placed,9,85.0,1094419.0
+1177,Student_177,Male,Hyderabad,2024-08-12,Data Analytics,Weekend,120,104,89,60,51,3.6,17,Placed,8,86.67,396502.0
+1178,Student_178,Male,Delhi,2024-01-20,Generative AI,Weekday,120,80,97,92,66,4.7,33,Placed,5,66.67,890611.0
+1179,Student_179,Male,Mumbai,2024-04-22,AI & ML,Weekday,120,82,99,95,90,2.5,28,Not Placed,8,68.33,
+1180,Student_180,Male,Delhi,2024-05-19,AI & ML,Weekend,120,102,79,83,61,3.9,30,Placed,8,85.0,1096305.0
+1181,Student_181,Male,Pune,2024-02-16,Data Science,Weekend,120,114,60,66,84,4.4,21,Placed,9,95.0,1037902.0
+1182,Student_182,Male,Mumbai,2024-01-01,Data Analytics,Weekend,120,75,67,56,92,,11,Placed,9,62.5,778977.0
+1183,Student_183,Female,Hyderabad,2024-03-30,Data Analytics,Weekday,120,106,50,68,50,3.0,17,Placed,7,88.33,991804.0
+1184,Student_184,Male,Mumbai,2024-05-21,Data Science,Weekend,120,112,94,91,94,4.2,9,Placed,7,93.33,728556.0
+1185,Student_185,Male,Mumbai,2024-11-15,AI & ML,Weekday,120,119,73,84,64,3.6,30,Not Placed,8,99.17,
+1186,Student_186,Male,Mumbai,2024-02-07,Generative AI,Weekday,120,74,47,82,75,2.2,7,Not Placed,6,61.67,
+1187,Student_187,Female,Chennai,2024-10-19,Data Science,Weekend,120,84,98,54,86,4.1,11,Placed,6,70.0,635468.0
+1188,Student_188,Male,Mumbai,2024-05-18,Generative AI,Weekday,120,95,61,79,70,,5,Not Placed,7,79.17,
+1189,Student_189,Male,Delhi,2024-12-21,AI & ML,Weekend,120,70,47,95,98,,21,Placed,6,58.33,934044.0
+1190,Student_190,Female,Pune,2024-11-28,Data Analytics,Weekend,120,110,88,93,80,3.5,29,Not Placed,7,91.67,
+1191,Student_191,Male,Bangalore,2024-09-15,AI & ML,Weekend,120,74,54,76,74,2.7,7,Not Placed,9,61.67,
+1192,Student_192,Male,Mumbai,2024-06-09,Data Science,Weekend,120,63,56,51,72,2.1,19,Placed,8,52.5,788455.0
+1193,Student_193,Male,Hyderabad,2024-06-26,Data Analytics,Weekend,120,80,99,65,73,3.2,33,Not Placed,5,66.67,
+1194,Student_194,Male,Mumbai,2024-01-10,Data Science,Weekday,120,72,62,64,87,2.9,36,Placed,8,60.0,938447.0
+1195,Student_195,Male,Hyderabad,2024-09-17,Data Science,Weekday,120,81,63,70,77,4.3,30,Placed,7,67.5,1000606.0
+1196,Student_196,Female,Delhi,2024-05-17,AI & ML,Weekend,120,78,84,48,70,3.1,20,Placed,7,65.0,831821.0
+1197,Student_197,Female,Hyderabad,2024-06-20,Data Science,Weekend,120,93,58,90,92,4.8,29,Placed,8,77.5,1025512.0
+1198,Student_198,Female,Bangalore,2024-01-13,AI & ML,Weekday,120,73,44,96,67,4.9,32,Not Placed,7,60.83,
+1199,Student_199,Male,Pune,2024-06-16,Data Analytics,Weekday,120,63,71,66,85,3.9,13,Not Placed,6,52.5,
+1200,Student_200,Male,Hyderabad,2024-05-09,AI & ML,Weekday,120,107,83,59,84,4.8,5,Placed,6,89.17,1146090.0
+1201,Student_201,Male,Hyderabad,2024-03-24,Data Analytics,Weekday,120,112,40,84,94,4.3,33,Not Placed,7,93.33,
+1202,Student_202,Female,Pune,2024-11-16,AI & ML,Weekend,120,111,62,65,58,3.6,26,Not Placed,7,92.5,
+1203,Student_203,Male,Bangalore,2024-11-14,Generative AI,Weekend,120,105,76,59,87,2.5,20,Placed,6,87.5,1098204.0
+1204,Student_204,Male,Mumbai,2024-04-10,Generative AI,Weekday,120,86,47,66,79,3.4,11,Placed,7,71.67,1175817.0
+1205,Student_205,Female,Hyderabad,2024-11-24,Data Science,Weekend,120,88,52,96,93,3.7,18,Placed,7,73.33,550231.0
+1206,Student_206,Male,Pune,2024-09-29,AI & ML,Weekday,120,106,47,72,83,4.6,33,Not Placed,8,88.33,
+1207,Student_207,Female,Delhi,2024-09-21,AI & ML,Weekend,120,87,96,58,81,3.4,23,Not Placed,5,72.5,
+1208,Student_208,Female,Pune,2024-02-07,Data Analytics,Weekday,120,94,62,71,52,4.7,23,Placed,6,78.33,841220.0
+1209,Student_209,Female,Delhi,2024-04-03,Data Science,Weekend,120,67,82,85,52,4.0,6,Not Placed,8,55.83,
+1210,Student_210,Male,Bangalore,2024-04-04,AI & ML,Weekday,120,75,40,84,77,2.4,19,Placed,5,62.5,750043.0
+1211,Student_211,Male,Mumbai,2024-10-31,Data Science,Weekday,120,101,84,72,93,5.0,7,Placed,7,84.17,324648.0
+1212,Student_212,Male,Pune,2024-03-09,Generative AI,Weekend,120,95,90,70,64,3.6,15,Placed,7,79.17,332966.0
+1213,Student_213,Male,Chennai,2024-11-13,AI & ML,Weekday,120,89,63,93,90,3.2,34,Placed,8,74.17,720993.0
+1214,Student_214,Male,Hyderabad,2024-08-23,AI & ML,Weekend,120,77,74,46,72,4.0,22,Placed,7,64.17,555733.0
+1215,Student_215,Male,Bangalore,2024-11-29,Data Science,Weekend,120,61,63,69,89,2.3,6,Placed,9,50.83,463639.0
+1216,Student_216,Male,Pune,2024-05-16,AI & ML,Weekday,120,108,56,47,60,3.9,36,Placed,8,90.0,546331.0
+1217,Student_217,Female,Hyderabad,2024-03-16,Data Science,Weekend,120,72,44,52,97,3.5,12,Placed,5,60.0,342598.0
+1218,Student_218,Male,Pune,2024-02-04,AI & ML,Weekend,120,63,59,88,81,3.2,26,Placed,8,52.5,490271.0
+1219,Student_219,Female,Delhi,2024-01-01,Data Analytics,Weekend,120,85,60,77,85,4.9,10,Not Placed,6,70.83,
+1220,Student_220,Male,Pune,2024-10-22,Data Science,Weekend,120,84,79,86,82,3.6,16,Placed,8,70.0,1147516.0
+1221,Student_221,Male,Chennai,2024-11-15,AI & ML,Weekend,120,89,97,96,73,2.7,19,Not Placed,7,74.17,
+1222,Student_222,Male,Pune,2024-02-29,Generative AI,Weekday,120,70,70,79,88,3.4,32,Placed,7,58.33,1020857.0
+1223,Student_223,Female,Pune,2024-11-15,AI & ML,Weekend,120,66,85,50,83,4.8,22,Placed,9,55.0,955538.0
+1224,Student_224,Female,Chennai,2024-12-14,Generative AI,Weekend,120,90,75,83,77,2.5,6,Not Placed,9,75.0,
+1225,Student_225,Female,Bangalore,2024-11-23,Generative AI,Weekend,120,103,50,96,86,2.6,17,Placed,9,85.83,317118.0
+1226,Student_226,Female,Pune,2024-09-23,Data Analytics,Weekend,120,69,91,67,56,2.0,19,Placed,5,57.5,322616.0
+1227,Student_227,Male,Chennai,2024-12-26,Data Science,Weekend,120,98,54,69,53,2.0,24,Not Placed,9,81.67,
+1228,Student_228,Female,Hyderabad,2024-08-16,AI & ML,Weekday,120,72,58,94,86,4.5,33,Placed,5,60.0,569745.0
+1229,Student_229,Male,Delhi,2024-09-26,Data Analytics,Weekend,120,90,46,87,50,,33,Placed,9,75.0,1111795.0
+1230,Student_230,Male,Delhi,2024-11-11,AI & ML,Weekday,120,66,90,63,50,3.1,7,Placed,5,55.0,302795.0
+1231,Student_231,Female,Pune,2024-10-12,Generative AI,Weekday,120,115,67,49,96,4.1,23,Placed,8,95.83,397462.0
+1232,Student_232,Female,Bangalore,2024-10-17,Data Science,Weekday,120,108,90,95,69,3.2,7,Placed,8,90.0,738480.0
+1233,Student_233,Female,Bangalore,2024-07-31,AI & ML,Weekday,120,101,82,55,68,4.9,18,Placed,7,84.17,665036.0
+1234,Student_234,Female,Hyderabad,2024-06-13,AI & ML,Weekend,120,101,97,56,78,4.9,8,Not Placed,5,84.17,
+1235,Student_235,Female,Pune,2024-01-05,Generative AI,Weekday,120,115,44,54,59,3.2,15,Not Placed,6,95.83,
+1236,Student_236,Female,Delhi,2024-12-04,AI & ML,Weekday,120,95,44,52,67,4.6,35,Not Placed,7,79.17,
+1237,Student_237,Female,Bangalore,2024-03-18,AI & ML,Weekend,120,79,69,68,77,4.3,36,Placed,8,65.83,1182297.0
+1238,Student_238,Female,Pune,2024-03-02,Generative AI,Weekend,120,63,93,72,84,2.9,31,Not Placed,5,52.5,
+1239,Student_239,Male,Bangalore,2024-05-11,Data Analytics,Weekend,120,113,71,85,92,2.7,34,Placed,9,94.17,1087163.0
+1240,Student_240,Female,Chennai,2024-03-29,Generative AI,Weekday,120,66,47,80,96,3.4,6,Not Placed,6,55.0,
+1241,Student_241,Female,Bangalore,2024-08-24,Data Analytics,Weekend,120,113,49,81,80,4.3,13,Not Placed,8,94.17,
+1242,Student_242,Male,Delhi,2024-02-11,Data Science,Weekend,120,60,77,65,76,4.9,32,Not Placed,7,50.0,
+1243,Student_243,Female,Mumbai,2024-03-29,Data Analytics,Weekday,120,103,86,52,60,4.3,35,Placed,5,85.83,377506.0
+1244,Student_244,Male,Hyderabad,2024-10-22,Data Analytics,Weekend,120,115,71,99,98,4.6,38,Placed,6,95.83,1064601.0
+1245,Student_245,Male,Hyderabad,2024-11-23,Data Science,Weekend,120,104,87,53,98,3.8,19,Placed,5,86.67,344130.0
+1246,Student_246,Female,Delhi,2024-10-21,Data Analytics,Weekend,120,101,67,91,87,4.5,29,Not Placed,9,84.17,
+1247,Student_247,Male,Bangalore,2024-04-13,Generative AI,Weekend,120,106,56,59,54,4.4,12,Placed,7,88.33,1154901.0
+1248,Student_248,Male,Pune,2024-01-14,Data Analytics,Weekday,120,118,70,92,57,3.1,13,Not Placed,5,98.33,
+1249,Student_249,Male,Bangalore,2024-10-14,Data Science,Weekend,120,72,47,90,83,3.7,36,Placed,8,60.0,719007.0
+1250,Student_250,Male,Delhi,2024-06-27,Generative AI,Weekend,120,114,79,84,97,,21,Placed,7,95.0,652580.0
+1251,Student_251,Female,Hyderabad,2024-05-04,Data Science,Weekday,120,81,64,62,61,2.1,39,Placed,8,67.5,501682.0
+1252,Student_252,Male,Bangalore,2024-12-18,Data Science,Weekend,120,113,48,86,87,4.4,23,Placed,5,94.17,674485.0
+1253,Student_253,Female,Hyderabad,2024-01-23,AI & ML,Weekday,120,80,41,64,50,2.5,33,Placed,7,66.67,523034.0
+1254,Student_254,Male,Pune,2024-03-03,AI & ML,Weekend,120,81,54,50,80,3.5,11,Placed,8,67.5,809394.0
+1255,Student_255,Male,Hyderabad,2024-05-22,Data Science,Weekday,120,87,89,56,53,4.4,32,Not Placed,9,72.5,
+1256,Student_256,Male,Hyderabad,2024-06-01,Data Science,Weekday,120,68,42,46,98,2.8,13,Placed,9,56.67,844061.0
+1257,Student_257,Male,Mumbai,2024-05-24,Data Science,Weekday,120,85,88,51,94,2.7,32,Placed,5,70.83,1090671.0
+1258,Student_258,Female,Mumbai,2024-08-12,AI & ML,Weekday,120,68,75,60,99,3.2,10,Not Placed,7,56.67,
+1259,Student_259,Female,Chennai,2024-11-04,AI & ML,Weekend,120,74,43,47,54,4.7,33,Not Placed,6,61.67,
+1260,Student_260,Male,Mumbai,2024-04-13,Data Analytics,Weekday,120,69,53,89,79,2.0,21,Not Placed,7,57.5,
+1261,Student_261,Male,Hyderabad,2024-04-13,Data Analytics,Weekend,120,83,80,47,73,4.7,20,Placed,9,69.17,793891.0
+1262,Student_262,Female,Delhi,2024-02-08,Data Science,Weekday,120,117,80,71,52,2.5,27,Not Placed,8,97.5,
+1263,Student_263,Male,Hyderabad,2024-07-16,Generative AI,Weekday,120,116,64,94,60,5.0,35,Not Placed,6,96.67,
+1264,Student_264,Male,Delhi,2024-05-13,Generative AI,Weekday,120,101,97,87,94,4.9,7,Placed,5,84.17,301515.0
+1265,Student_265,Male,Delhi,2024-03-07,AI & ML,Weekend,120,67,94,84,53,3.5,25,Placed,6,55.83,397206.0
+1266,Student_266,Female,Mumbai,2024-06-27,AI & ML,Weekday,120,83,89,82,75,3.5,30,Placed,5,69.17,545282.0
+1267,Student_267,Female,Bangalore,2024-02-11,AI & ML,Weekend,120,75,49,77,76,3.4,26,Placed,6,62.5,1059990.0
+1268,Student_268,Female,Pune,2024-01-15,Data Science,Weekend,120,108,60,72,95,3.9,16,Not Placed,5,90.0,
+1269,Student_269,Male,Mumbai,2024-04-20,Generative AI,Weekend,120,85,75,45,92,2.3,17,Placed,5,70.83,1142672.0
+1270,Student_270,Male,Mumbai,2024-06-05,Data Analytics,Weekend,120,86,51,99,76,2.1,15,Not Placed,6,71.67,
+1271,Student_271,Female,Bangalore,2024-10-15,Data Science,Weekend,120,96,66,52,91,2.2,20,Placed,6,80.0,1069565.0
+1272,Student_272,Female,Pune,2024-08-18,Data Analytics,Weekend,120,63,79,81,99,3.3,12,Placed,5,52.5,855474.0
+1273,Student_273,Female,Hyderabad,2024-06-05,Data Analytics,Weekend,120,109,41,76,55,2.8,6,Placed,9,90.83,851216.0
+1274,Student_274,Female,Chennai,2024-02-07,Data Science,Weekend,120,83,93,92,64,3.9,34,Placed,6,69.17,1053624.0
+1275,Student_275,Male,Chennai,2024-04-06,Data Analytics,Weekend,120,78,52,87,79,5.0,34,Not Placed,7,65.0,
+1276,Student_276,Female,Hyderabad,2024-10-15,Generative AI,Weekday,120,95,92,81,91,3.2,16,Not Placed,8,79.17,
+1277,Student_277,Male,Mumbai,2024-09-10,Data Analytics,Weekday,120,119,71,48,86,3.7,14,Placed,5,99.17,649173.0
+1278,Student_278,Female,Pune,2024-07-14,Generative AI,Weekday,120,98,70,74,86,3.2,15,Placed,5,81.67,844999.0
+1279,Student_279,Male,Mumbai,2024-03-26,Generative AI,Weekday,120,69,55,50,91,4.5,19,Placed,8,57.5,879250.0
+1280,Student_280,Female,Delhi,2024-11-17,Generative AI,Weekday,120,84,71,90,86,4.7,20,Not Placed,9,70.0,
+1281,Student_281,Female,Mumbai,2024-01-10,AI & ML,Weekend,120,77,71,98,84,4.6,21,Placed,8,64.17,860849.0
+1282,Student_282,Female,Mumbai,2024-01-05,Data Analytics,Weekend,120,78,99,63,72,4.9,30,Placed,6,65.0,506555.0
+1283,Student_283,Female,Hyderabad,2024-05-02,Data Science,Weekend,120,95,73,76,55,2.1,6,Placed,8,79.17,791087.0
+1284,Student_284,Male,Hyderabad,2024-11-25,Data Science,Weekend,120,69,50,53,53,4.5,16,Not Placed,5,57.5,
+1285,Student_285,Female,Hyderabad,2024-12-18,Data Analytics,Weekend,120,92,49,56,67,4.3,30,Placed,8,76.67,301577.0
+1286,Student_286,Male,Chennai,2024-04-27,AI & ML,Weekend,120,114,54,55,58,,27,Placed,7,95.0,407792.0
+1287,Student_287,Male,Delhi,2024-10-20,AI & ML,Weekend,120,109,56,90,98,4.9,22,Not Placed,6,90.83,
+1288,Student_288,Male,Hyderabad,2024-06-07,Generative AI,Weekday,120,64,79,99,78,2.4,36,Placed,8,53.33,538540.0
+1289,Student_289,Male,Pune,2024-10-29,Data Analytics,Weekday,120,106,57,60,62,4.0,7,Placed,5,88.33,528506.0
+1290,Student_290,Female,Chennai,2024-08-15,Data Analytics,Weekday,120,108,94,45,96,,7,Not Placed,6,90.0,
+1291,Student_291,Male,Bangalore,2024-12-30,Data Science,Weekday,120,94,48,89,66,3.3,34,Not Placed,5,78.33,
+1292,Student_292,Male,Pune,2024-08-03,Data Analytics,Weekend,120,103,64,99,94,4.2,5,Placed,9,85.83,372227.0
+1293,Student_293,Male,Pune,2024-07-02,AI & ML,Weekend,120,93,79,97,81,3.7,34,Placed,7,77.5,1148389.0
+1294,Student_294,Female,Hyderabad,2024-01-15,Data Analytics,Weekend,120,92,98,65,97,3.3,36,Placed,9,76.67,889719.0
+1295,Student_295,Female,Bangalore,2024-06-05,Data Science,Weekday,120,114,53,74,71,,32,Not Placed,7,95.0,
+1296,Student_296,Female,Bangalore,2024-05-15,Generative AI,Weekend,120,80,99,57,53,4.5,25,Placed,8,66.67,1158326.0
+1297,Student_297,Female,Chennai,2024-09-17,Data Science,Weekend,120,76,97,78,54,2.4,17,Not Placed,6,63.33,
+1298,Student_298,Male,Bangalore,2024-06-05,Data Science,Weekend,120,81,64,48,86,3.3,31,Placed,8,67.5,1019132.0
+1299,Student_299,Male,Delhi,2024-02-16,Generative AI,Weekday,120,107,89,72,90,4.7,11,Placed,7,89.17,450653.0
+1300,Student_300,Female,Hyderabad,2024-11-19,Data Science,Weekend,120,96,61,82,98,4.5,26,Not Placed,7,80.0,
+1301,Student_301,Male,Bangalore,2024-11-27,Data Science,Weekday,120,74,91,75,62,3.2,14,Not Placed,7,61.67,
+1302,Student_302,Male,Chennai,2024-06-21,Data Analytics,Weekday,120,94,69,99,83,4.3,19,Placed,5,78.33,690992.0
+1303,Student_303,Male,Delhi,2024-05-09,Data Analytics,Weekday,120,87,59,71,94,4.5,19,Placed,6,72.5,1019533.0
+1304,Student_304,Female,Mumbai,2024-04-04,Generative AI,Weekday,120,66,60,49,71,4.7,8,Placed,8,55.0,638250.0
+1305,Student_305,Female,Mumbai,2024-04-24,Data Analytics,Weekend,120,91,83,69,72,3.6,36,Not Placed,8,75.83,
+1306,Student_306,Male,Delhi,2024-08-30,Data Analytics,Weekday,120,70,71,47,52,2.6,27,Not Placed,9,58.33,
+1307,Student_307,Female,Chennai,2024-10-18,Data Science,Weekday,120,69,90,77,91,2.8,10,Placed,7,57.5,643154.0
+1308,Student_308,Female,Delhi,2024-10-08,AI & ML,Weekend,120,68,85,48,83,2.9,28,Not Placed,7,56.67,
+1309,Student_309,Female,Hyderabad,2024-10-25,Data Analytics,Weekend,120,73,88,69,81,3.8,24,Placed,7,60.83,524737.0
+1310,Student_310,Female,Hyderabad,2024-10-09,AI & ML,Weekday,120,72,95,64,94,2.1,24,Placed,8,60.0,1194235.0
+1311,Student_311,Female,Mumbai,2024-03-09,Data Analytics,Weekend,120,116,60,78,98,3.9,16,Placed,9,96.67,943970.0
+1312,Student_312,Male,Bangalore,2024-05-27,Data Analytics,Weekday,120,84,74,70,70,3.1,37,Placed,5,70.0,837674.0
+1313,Student_313,Female,Chennai,2024-01-11,Generative AI,Weekday,120,61,97,49,95,2.9,32,Placed,6,50.83,686213.0
+1314,Student_314,Male,Mumbai,2024-09-10,Generative AI,Weekday,120,94,71,79,93,4.6,12,Placed,5,78.33,354460.0
+1315,Student_315,Male,Bangalore,2024-11-25,Generative AI,Weekday,120,66,69,72,70,3.4,5,Placed,8,55.0,699437.0
+1316,Student_316,Female,Bangalore,2024-12-25,AI & ML,Weekend,120,80,94,73,93,2.3,26,Not Placed,7,66.67,
+1317,Student_317,Male,Hyderabad,2024-02-07,Data Science,Weekday,120,77,78,53,60,4.5,10,Placed,6,64.17,415375.0
+1318,Student_318,Male,Pune,2024-05-13,Data Analytics,Weekend,120,62,88,96,88,,25,Placed,8,51.67,1199092.0
+1319,Student_319,Male,Pune,2024-07-18,Data Analytics,Weekend,120,101,51,82,53,4.2,36,Placed,8,84.17,452117.0
+1320,Student_320,Female,Delhi,2024-01-23,Data Analytics,Weekend,120,113,80,94,50,4.3,39,Not Placed,8,94.17,
+1321,Student_321,Female,Hyderabad,2024-10-29,AI & ML,Weekend,120,98,86,50,77,3.1,19,Placed,6,81.67,416582.0
+1322,Student_322,Male,Bangalore,2024-12-11,Generative AI,Weekday,120,100,57,63,73,4.5,9,Placed,6,83.33,798909.0
+1323,Student_323,Female,Chennai,2024-10-28,Data Science,Weekend,120,108,60,88,84,3.5,10,Not Placed,9,90.0,
+1324,Student_324,Female,Pune,2024-12-28,AI & ML,Weekday,120,70,52,55,62,3.4,29,Placed,9,58.33,978066.0
+1325,Student_325,Female,Bangalore,2024-08-05,Generative AI,Weekend,120,98,60,46,96,2.1,33,Placed,5,81.67,1129203.0
+1326,Student_326,Female,Pune,2024-05-20,AI & ML,Weekend,120,83,47,91,83,2.9,11,Not Placed,6,69.17,
+1327,Student_327,Male,Pune,2024-04-13,Data Science,Weekday,120,119,85,88,60,4.8,17,Placed,6,99.17,1053375.0
+1328,Student_328,Male,Pune,2024-07-28,Generative AI,Weekday,120,105,79,88,85,3.2,22,Placed,6,87.5,352949.0
+1329,Student_329,Female,Chennai,2024-04-20,AI & ML,Weekday,120,78,85,53,66,3.6,6,Placed,9,65.0,763930.0
+1330,Student_330,Female,Hyderabad,2024-04-13,Data Science,Weekend,120,63,46,65,84,3.6,12,Placed,8,52.5,395558.0
+1331,Student_331,Male,Chennai,2024-11-11,Data Analytics,Weekend,120,85,62,68,67,3.8,15,Placed,7,70.83,708456.0
+1332,Student_332,Male,Mumbai,2024-06-19,Data Science,Weekday,120,97,83,78,89,2.2,37,Placed,9,80.83,1188704.0
+1333,Student_333,Female,Bangalore,2024-12-21,Data Analytics,Weekday,120,101,71,66,71,3.1,31,Placed,6,84.17,1089148.0
+1334,Student_334,Male,Hyderabad,2024-11-19,AI & ML,Weekday,120,91,50,47,73,4.2,24,Placed,9,75.83,447646.0
+1335,Student_335,Female,Hyderabad,2024-05-12,Generative AI,Weekday,120,98,61,56,68,2.6,16,Not Placed,5,81.67,
+1336,Student_336,Female,Hyderabad,2024-10-19,Generative AI,Weekend,120,104,61,72,86,2.6,35,Placed,6,86.67,766933.0
+1337,Student_337,Male,Hyderabad,2024-11-23,AI & ML,Weekday,120,105,82,74,88,2.0,31,Placed,5,87.5,804515.0
+1338,Student_338,Male,Chennai,2024-05-06,Generative AI,Weekday,120,95,64,70,70,3.3,36,Not Placed,6,79.17,
+1339,Student_339,Female,Hyderabad,2024-04-15,Generative AI,Weekday,120,99,61,92,57,4.6,14,Not Placed,9,82.5,
+1340,Student_340,Female,Delhi,2024-04-01,Data Analytics,Weekday,120,96,67,65,77,2.2,7,Placed,8,80.0,371916.0
+1341,Student_341,Male,Bangalore,2024-10-13,AI & ML,Weekend,120,92,68,72,54,2.6,31,Not Placed,7,76.67,
+1342,Student_342,Female,Hyderabad,2024-02-20,Data Science,Weekday,120,95,52,70,66,2.9,39,Placed,5,79.17,559590.0
+1343,Student_343,Male,Bangalore,2024-01-29,Data Analytics,Weekend,120,62,57,77,86,4.2,35,Placed,9,51.67,1072378.0
+1344,Student_344,Female,Delhi,2024-10-22,AI & ML,Weekday,120,68,41,65,85,3.9,19,Not Placed,8,56.67,
+1345,Student_345,Male,Delhi,2024-10-23,Data Analytics,Weekday,120,67,68,79,68,3.2,20,Placed,9,55.83,1086895.0
+1346,Student_346,Male,Bangalore,2024-08-01,Data Science,Weekend,120,92,60,96,76,4.3,17,Placed,5,76.67,374694.0
+1347,Student_347,Male,Pune,2024-09-23,Data Science,Weekday,120,118,54,78,83,3.8,39,Placed,7,98.33,713867.0
+1348,Student_348,Female,Mumbai,2024-09-13,AI & ML,Weekend,120,65,91,85,60,4.7,15,Placed,9,54.17,1155126.0
+1349,Student_349,Female,Pune,2024-10-28,Data Science,Weekend,120,100,66,95,94,4.5,25,Placed,6,83.33,582152.0
+1350,Student_350,Male,Pune,2024-04-10,Data Analytics,Weekday,120,98,89,91,96,2.8,15,Not Placed,8,81.67,
+1351,Student_351,Female,Chennai,2024-12-11,Data Science,Weekend,120,63,70,62,61,2.8,34,Placed,9,52.5,862473.0
+1352,Student_352,Male,Pune,2024-04-19,Data Analytics,Weekend,120,72,54,55,70,2.4,39,Not Placed,8,60.0,
+1353,Student_353,Male,Hyderabad,2024-06-30,Data Analytics,Weekend,120,108,90,67,60,3.0,26,Placed,6,90.0,562048.0
+1354,Student_354,Female,Chennai,2024-11-08,Data Science,Weekend,120,119,62,92,88,5.0,35,Not Placed,7,99.17,
+1355,Student_355,Female,Chennai,2024-01-01,AI & ML,Weekend,120,61,63,66,77,3.2,18,Not Placed,7,50.83,
+1356,Student_356,Male,Delhi,2024-11-14,Generative AI,Weekend,120,119,83,61,54,2.7,28,Not Placed,6,99.17,
+1357,Student_357,Female,Pune,2024-02-24,Data Science,Weekend,120,64,52,49,66,4.3,36,Placed,8,53.33,846792.0
+1358,Student_358,Female,Delhi,2024-05-28,Data Analytics,Weekend,120,103,61,88,69,3.6,36,Placed,9,85.83,354970.0
+1359,Student_359,Male,Bangalore,2024-11-04,Data Analytics,Weekday,120,86,82,55,90,2.4,19,Placed,6,71.67,578910.0
+1360,Student_360,Male,Mumbai,2024-05-16,Data Science,Weekday,120,91,76,74,95,3.1,39,Not Placed,5,75.83,
+1361,Student_361,Female,Chennai,2024-07-20,AI & ML,Weekend,120,80,72,59,61,3.2,7,Not Placed,8,66.67,
+1362,Student_362,Male,Bangalore,2024-11-08,AI & ML,Weekday,120,67,95,71,55,,20,Placed,7,55.83,704911.0
+1363,Student_363,Male,Bangalore,2024-04-26,Data Analytics,Weekend,120,97,42,79,66,2.1,9,Placed,6,80.83,711012.0
+1364,Student_364,Female,Hyderabad,2024-06-02,Data Analytics,Weekend,120,67,93,77,68,2.8,25,Placed,7,55.83,473615.0
+1365,Student_365,Male,Mumbai,2024-10-17,AI & ML,Weekday,120,109,58,64,75,3.6,14,Placed,8,90.83,797666.0
+1366,Student_366,Male,Bangalore,2024-03-03,Generative AI,Weekend,120,62,62,60,97,2.8,23,Placed,7,51.67,988499.0
+1367,Student_367,Female,Bangalore,2024-08-31,Data Science,Weekend,120,113,68,78,93,3.9,29,Not Placed,6,94.17,
+1368,Student_368,Female,Mumbai,2024-01-25,Data Analytics,Weekend,120,103,69,46,93,3.4,8,Not Placed,8,85.83,
+1369,Student_369,Male,Mumbai,2024-03-30,Data Analytics,Weekend,120,117,78,79,81,3.1,33,Placed,5,97.5,833090.0
+1370,Student_370,Male,Bangalore,2024-03-15,AI & ML,Weekday,120,62,83,84,55,,23,Placed,6,51.67,471277.0
+1371,Student_371,Female,Mumbai,2024-10-20,Data Science,Weekend,120,81,86,72,85,3.9,6,Placed,9,67.5,791966.0
+1372,Student_372,Female,Bangalore,2024-07-28,AI & ML,Weekend,120,65,64,91,87,2.4,14,Placed,6,54.17,596303.0
+1373,Student_373,Female,Bangalore,2024-12-12,Data Science,Weekend,120,61,76,83,60,3.7,29,Placed,8,50.83,311516.0
+1374,Student_374,Female,Hyderabad,2024-01-17,Data Science,Weekday,120,82,86,50,82,4.3,24,Placed,6,68.33,612636.0
+1375,Student_375,Male,Pune,2024-05-07,Data Science,Weekend,120,103,47,53,73,4.1,23,Not Placed,5,85.83,
+1376,Student_376,Female,Bangalore,2024-12-29,Data Analytics,Weekday,120,61,81,64,72,2.5,27,Placed,5,50.83,938046.0
+1377,Student_377,Female,Delhi,2024-09-07,Generative AI,Weekday,120,97,97,45,64,4.9,28,Placed,9,80.83,854768.0
+1378,Student_378,Male,Chennai,2024-06-27,AI & ML,Weekend,120,76,55,52,76,3.3,15,Not Placed,7,63.33,
+1379,Student_379,Female,Pune,2024-06-30,Generative AI,Weekend,120,94,47,99,60,2.5,38,Not Placed,8,78.33,
+1380,Student_380,Male,Pune,2024-05-31,AI & ML,Weekday,120,93,40,67,99,2.5,32,Placed,8,77.5,672339.0
+1381,Student_381,Female,Pune,2024-01-25,Data Science,Weekend,120,82,83,47,66,2.3,9,Placed,7,68.33,478838.0
+1382,Student_382,Female,Hyderabad,2024-06-28,Data Analytics,Weekday,120,89,44,48,63,4.4,9,Placed,5,74.17,1125169.0
+1383,Student_383,Female,Bangalore,2024-07-16,Generative AI,Weekday,120,111,42,69,76,2.4,25,Not Placed,5,92.5,
+1384,Student_384,Male,Hyderabad,2024-12-09,Data Analytics,Weekend,120,67,40,91,67,2.4,16,Not Placed,6,55.83,
+1385,Student_385,Male,Bangalore,2024-06-09,AI & ML,Weekend,120,81,43,82,77,4.6,8,Not Placed,9,67.5,
+1386,Student_386,Female,Hyderabad,2024-06-25,Data Analytics,Weekday,120,103,79,59,96,3.0,24,Placed,9,85.83,1073617.0
+1387,Student_387,Male,Hyderabad,2024-10-11,Data Analytics,Weekday,120,117,74,65,96,2.1,29,Not Placed,9,97.5,
+1388,Student_388,Male,Chennai,2024-03-03,Generative AI,Weekday,120,95,71,79,53,2.2,18,Placed,6,79.17,794670.0
+1389,Student_389,Male,Delhi,2024-05-29,Data Science,Weekday,120,64,81,97,56,2.4,15,Placed,9,53.33,1101818.0
+1390,Student_390,Male,Hyderabad,2024-06-02,Data Analytics,Weekend,120,72,73,97,94,2.6,36,Placed,7,60.0,1191150.0
+1391,Student_391,Male,Chennai,2024-06-04,Data Science,Weekend,120,88,82,90,84,4.0,15,Placed,6,73.33,1123857.0
+1392,Student_392,Male,Mumbai,2024-02-18,AI & ML,Weekend,120,90,64,96,97,2.5,22,Placed,7,75.0,421635.0
+1393,Student_393,Female,Delhi,2024-12-02,Data Analytics,Weekend,120,106,49,58,58,2.4,31,Not Placed,6,88.33,
+1394,Student_394,Female,Hyderabad,2024-03-24,Generative AI,Weekend,120,116,60,80,57,4.3,22,Not Placed,9,96.67,
+1395,Student_395,Male,Pune,2024-12-26,AI & ML,Weekday,120,114,85,56,94,4.0,27,Placed,7,95.0,811566.0
+1396,Student_396,Female,Mumbai,2024-06-25,AI & ML,Weekend,120,75,78,61,66,3.3,15,Placed,7,62.5,353634.0
+1397,Student_397,Female,Mumbai,2024-05-27,Generative AI,Weekend,120,101,66,83,66,3.6,25,Placed,7,84.17,1003022.0
+1398,Student_398,Female,Chennai,2024-04-27,Data Analytics,Weekend,120,89,66,53,98,2.9,9,Placed,6,74.17,1173420.0
+1399,Student_399,Female,Mumbai,2024-12-07,Data Analytics,Weekend,120,116,41,79,82,3.4,27,Placed,8,96.67,1059144.0
+1400,Student_400,Male,Delhi,2024-03-03,AI & ML,Weekend,120,114,80,57,81,3.5,29,Not Placed,9,95.0,
+1401,Student_401,Female,Hyderabad,2024-07-07,Data Analytics,Weekday,120,75,87,59,57,3.2,14,Placed,7,62.5,792503.0
+1402,Student_402,Female,Hyderabad,2024-12-25,Data Science,Weekday,120,71,52,62,68,4.7,26,Placed,8,59.17,518599.0
+1403,Student_403,Male,Pune,2024-02-18,Generative AI,Weekday,120,76,48,95,87,2.0,23,Placed,9,63.33,537919.0
+1404,Student_404,Male,Chennai,2024-11-22,Data Science,Weekend,120,75,91,77,52,4.3,5,Not Placed,9,62.5,
+1405,Student_405,Female,Pune,2024-09-13,Data Analytics,Weekday,120,71,75,50,54,2.4,11,Not Placed,7,59.17,
+1406,Student_406,Female,Mumbai,2024-08-11,AI & ML,Weekday,120,67,61,71,62,4.4,8,Not Placed,7,55.83,
+1407,Student_407,Female,Pune,2024-05-20,Generative AI,Weekend,120,79,81,67,96,,5,Not Placed,6,65.83,
+1408,Student_408,Female,Delhi,2024-08-02,Data Analytics,Weekend,120,62,65,71,95,4.5,19,Placed,8,51.67,591568.0
+1409,Student_409,Female,Hyderabad,2024-07-29,Data Analytics,Weekend,120,75,97,78,80,2.3,16,Placed,8,62.5,650988.0
+1410,Student_410,Female,Mumbai,2024-11-13,AI & ML,Weekday,120,89,93,90,65,3.7,26,Not Placed,7,74.17,
+1411,Student_411,Male,Pune,2024-02-01,AI & ML,Weekday,120,104,51,82,99,3.5,26,Placed,9,86.67,341505.0
+1412,Student_412,Female,Chennai,2024-06-06,Data Science,Weekend,120,82,56,58,81,4.1,21,Placed,7,68.33,402478.0
+1413,Student_413,Female,Delhi,2024-10-11,Generative AI,Weekend,120,87,53,80,71,3.6,33,Placed,9,72.5,362699.0
+1414,Student_414,Male,Delhi,2024-10-31,Generative AI,Weekday,120,110,53,97,78,3.6,18,Placed,9,91.67,718680.0
+1415,Student_415,Male,Pune,2024-10-12,AI & ML,Weekday,120,99,96,52,71,3.3,24,Placed,7,82.5,454721.0
+1416,Student_416,Male,Hyderabad,2024-05-23,Data Science,Weekend,120,113,73,79,92,2.9,37,Placed,5,94.17,1121190.0
+1417,Student_417,Male,Pune,2024-01-19,Generative AI,Weekend,120,64,92,63,52,3.4,19,Not Placed,8,53.33,
+1418,Student_418,Female,Mumbai,2024-01-18,AI & ML,Weekday,120,79,96,74,59,2.4,16,Placed,9,65.83,578518.0
+1419,Student_419,Female,Pune,2024-09-13,Data Analytics,Weekend,120,99,59,58,91,4.9,24,Placed,9,82.5,942974.0
+1420,Student_420,Female,Delhi,2024-03-18,Generative AI,Weekday,120,115,50,64,70,4.1,34,Placed,5,95.83,565919.0
+1421,Student_421,Female,Pune,2024-06-23,Data Science,Weekday,120,103,55,93,65,4.9,7,Placed,6,85.83,1113820.0
+1422,Student_422,Female,Hyderabad,2024-07-12,Data Science,Weekday,120,60,90,69,61,2.7,32,Placed,5,50.0,685944.0
+1423,Student_423,Female,Chennai,2024-04-22,Data Science,Weekday,120,116,70,84,51,4.6,30,Placed,5,96.67,1107461.0
+1424,Student_424,Male,Bangalore,2024-04-23,Data Analytics,Weekend,120,89,94,68,90,4.4,34,Placed,9,74.17,908269.0
+1425,Student_425,Female,Pune,2024-08-09,Generative AI,Weekend,120,80,45,58,73,4.0,17,Placed,8,66.67,615783.0
+1426,Student_426,Male,Hyderabad,2024-06-14,Generative AI,Weekday,120,79,95,70,84,,17,Placed,5,65.83,414010.0
+1427,Student_427,Male,Hyderabad,2024-11-14,Data Analytics,Weekday,120,65,58,82,79,2.9,6,Placed,6,54.17,855393.0
+1428,Student_428,Female,Chennai,2024-05-11,Generative AI,Weekday,120,81,76,67,79,4.4,6,Placed,7,67.5,823472.0
+1429,Student_429,Male,Delhi,2024-09-20,Data Analytics,Weekday,120,77,97,66,96,3.5,30,Placed,5,64.17,706884.0
+1430,Student_430,Female,Hyderabad,2024-02-24,Data Analytics,Weekday,120,67,43,92,84,2.2,15,Placed,5,55.83,559021.0
+1431,Student_431,Male,Hyderabad,2024-12-24,Data Analytics,Weekend,120,98,86,63,68,2.9,12,Placed,6,81.67,447032.0
+1432,Student_432,Female,Hyderabad,2024-05-10,Data Science,Weekend,120,91,43,90,99,4.8,26,Placed,8,75.83,950807.0
+1433,Student_433,Male,Hyderabad,2024-10-14,Generative AI,Weekend,120,92,59,95,57,4.6,24,Placed,5,76.67,442429.0
+1434,Student_434,Female,Mumbai,2024-09-22,Data Analytics,Weekend,120,112,49,47,75,4.9,12,Placed,5,93.33,757820.0
+1435,Student_435,Female,Mumbai,2024-06-10,Generative AI,Weekday,120,75,63,86,98,3.9,33,Not Placed,8,62.5,
+1436,Student_436,Female,Delhi,2024-03-27,Data Science,Weekday,120,71,93,63,89,2.7,30,Not Placed,6,59.17,
+1437,Student_437,Female,Pune,2024-02-24,Data Analytics,Weekday,120,97,74,53,56,2.5,34,Not Placed,5,80.83,
+1438,Student_438,Female,Hyderabad,2024-10-14,AI & ML,Weekday,120,111,65,72,79,2.6,21,Not Placed,8,92.5,
+1439,Student_439,Male,Chennai,2024-06-26,Data Science,Weekday,120,93,76,64,56,2.1,24,Placed,5,77.5,969986.0
+1440,Student_440,Male,Pune,2024-12-14,AI & ML,Weekend,120,73,77,89,52,,20,Not Placed,7,60.83,
+1441,Student_441,Male,Chennai,2024-01-08,Generative AI,Weekday,120,95,60,51,50,2.6,11,Placed,9,79.17,1094383.0
+1442,Student_442,Female,Pune,2024-11-16,Generative AI,Weekend,120,92,93,58,85,3.2,20,Placed,7,76.67,581209.0
+1443,Student_443,Male,Delhi,2024-11-08,Data Science,Weekend,120,82,79,53,74,4.8,31,Placed,5,68.33,1187935.0
+1444,Student_444,Female,Hyderabad,2024-09-03,Generative AI,Weekend,120,109,78,99,86,3.3,27,Placed,6,90.83,405072.0
+1445,Student_445,Female,Hyderabad,2024-11-18,AI & ML,Weekend,120,104,60,63,50,4.6,28,Not Placed,9,86.67,
+1446,Student_446,Male,Bangalore,2024-09-11,Data Analytics,Weekday,120,61,49,91,64,3.8,13,Placed,7,50.83,389360.0
+1447,Student_447,Male,Chennai,2024-11-23,Data Analytics,Weekend,120,100,77,96,86,2.7,39,Not Placed,8,83.33,
+1448,Student_448,Female,Pune,2024-02-23,Data Analytics,Weekend,120,80,85,58,62,3.1,24,Placed,6,66.67,538009.0
+1449,Student_449,Male,Pune,2024-09-05,Data Science,Weekend,120,61,43,82,89,2.3,21,Placed,7,50.83,1007062.0
+1450,Student_450,Female,Mumbai,2024-08-26,Generative AI,Weekday,120,86,99,97,57,3.0,35,Placed,8,71.67,992353.0
+1451,Student_451,Female,Bangalore,2024-08-16,AI & ML,Weekday,120,116,96,80,54,4.0,12,Placed,5,96.67,987235.0
+1452,Student_452,Female,Mumbai,2024-03-07,Generative AI,Weekday,120,68,84,84,58,2.2,19,Not Placed,8,56.67,
+1453,Student_453,Female,Mumbai,2024-02-20,Generative AI,Weekend,120,60,59,61,50,2.6,35,Placed,7,50.0,961414.0
+1454,Student_454,Female,Mumbai,2024-04-06,Generative AI,Weekend,120,70,56,74,85,3.1,34,Placed,7,58.33,530881.0
+1455,Student_455,Male,Chennai,2024-04-01,Data Analytics,Weekday,120,62,94,53,84,4.9,24,Not Placed,5,51.67,
+1456,Student_456,Male,Chennai,2024-09-20,AI & ML,Weekend,120,111,46,77,51,4.4,16,Placed,8,92.5,741733.0
+1457,Student_457,Female,Delhi,2024-10-17,AI & ML,Weekday,120,82,43,96,89,4.2,21,Not Placed,8,68.33,
+1458,Student_458,Female,Delhi,2024-04-05,Generative AI,Weekday,120,85,68,69,72,2.3,34,Placed,5,70.83,853958.0
+1459,Student_459,Male,Mumbai,2024-03-28,Data Analytics,Weekend,120,63,53,58,58,4.3,33,Placed,8,52.5,1135544.0
+1460,Student_460,Male,Bangalore,2024-03-18,Data Analytics,Weekend,120,77,42,55,83,4.4,23,Placed,5,64.17,1174820.0
+1461,Student_461,Female,Pune,2024-10-14,AI & ML,Weekend,120,114,63,97,95,,15,Placed,6,95.0,651300.0
+1462,Student_462,Male,Chennai,2024-04-29,Data Analytics,Weekend,120,65,76,79,63,5.0,38,Placed,7,54.17,459379.0
+1463,Student_463,Female,Bangalore,2024-10-28,Data Analytics,Weekday,120,94,55,85,53,3.0,11,Placed,6,78.33,1068447.0
+1464,Student_464,Male,Hyderabad,2024-06-13,Data Analytics,Weekday,120,81,97,58,79,,38,Not Placed,9,67.5,
+1465,Student_465,Female,Chennai,2024-06-30,Data Science,Weekday,120,102,94,74,80,,24,Not Placed,9,85.0,
+1466,Student_466,Male,Chennai,2024-08-10,Generative AI,Weekday,120,74,91,85,87,2.0,28,Placed,9,61.67,494152.0
+1467,Student_467,Female,Delhi,2024-11-06,AI & ML,Weekday,120,81,43,48,60,3.4,14,Placed,5,67.5,1179780.0
+1468,Student_468,Male,Pune,2024-01-07,AI & ML,Weekend,120,119,95,48,84,4.9,36,Placed,8,99.17,903623.0
+1469,Student_469,Male,Pune,2024-11-25,Data Science,Weekday,120,96,63,72,57,2.3,19,Placed,6,80.0,1112744.0
+1470,Student_470,Female,Hyderabad,2024-09-19,Generative AI,Weekday,120,111,73,52,52,3.6,24,Not Placed,6,92.5,
+1471,Student_471,Male,Hyderabad,2024-06-09,AI & ML,Weekday,120,101,69,46,63,4.9,7,Placed,6,84.17,955032.0
+1472,Student_472,Female,Chennai,2024-05-30,Data Analytics,Weekend,120,71,57,85,62,,12,Placed,6,59.17,1076001.0
+1473,Student_473,Male,Mumbai,2024-03-25,AI & ML,Weekend,120,106,58,90,94,2.6,27,Placed,9,88.33,783178.0
+1474,Student_474,Female,Delhi,2024-05-26,Data Analytics,Weekend,120,108,70,66,81,3.7,15,Not Placed,6,90.0,
+1475,Student_475,Male,Delhi,2024-04-21,Data Science,Weekend,120,101,99,85,83,2.6,12,Placed,8,84.17,471349.0
+1476,Student_476,Female,Chennai,2024-02-05,Data Analytics,Weekday,120,97,99,99,94,3.6,33,Placed,9,80.83,855839.0
+1477,Student_477,Male,Bangalore,2024-10-11,AI & ML,Weekday,120,77,58,60,68,2.2,34,Placed,6,64.17,914101.0
+1478,Student_478,Female,Mumbai,2024-07-06,AI & ML,Weekend,120,104,88,73,87,3.8,14,Placed,5,86.67,749813.0
+1479,Student_479,Male,Chennai,2024-03-22,AI & ML,Weekend,120,94,85,93,65,3.6,32,Placed,7,78.33,1187457.0
+1480,Student_480,Female,Mumbai,2024-01-02,Data Science,Weekday,120,89,58,92,51,4.2,17,Placed,7,74.17,686486.0
+1481,Student_481,Female,Mumbai,2024-10-29,Data Science,Weekday,120,83,61,74,89,3.9,36,Not Placed,7,69.17,
+1482,Student_482,Female,Mumbai,2024-07-15,Generative AI,Weekend,120,101,63,56,66,3.6,30,Placed,9,84.17,309637.0
+1483,Student_483,Male,Chennai,2024-01-11,AI & ML,Weekend,120,89,84,79,83,4.1,26,Placed,6,74.17,1129690.0
+1484,Student_484,Female,Delhi,2024-08-21,Data Analytics,Weekend,120,73,51,55,91,2.4,8,Not Placed,9,60.83,
+1485,Student_485,Male,Delhi,2024-07-13,Data Science,Weekend,120,65,69,90,65,3.8,35,Not Placed,8,54.17,
+1486,Student_486,Female,Mumbai,2024-04-28,AI & ML,Weekday,120,62,97,94,87,2.5,22,Placed,5,51.67,716704.0
+1487,Student_487,Male,Bangalore,2024-01-20,AI & ML,Weekday,120,75,77,65,51,4.8,28,Placed,5,62.5,952158.0
+1488,Student_488,Female,Pune,2024-09-17,Data Science,Weekday,120,66,92,65,51,2.2,27,Placed,7,55.0,797760.0
+1489,Student_489,Male,Chennai,2024-10-19,Generative AI,Weekend,120,111,70,49,75,3.3,26,Not Placed,7,92.5,
+1490,Student_490,Male,Pune,2024-09-12,Data Science,Weekend,120,73,75,92,62,4.1,6,Placed,7,60.83,667747.0
+1491,Student_491,Female,Bangalore,2024-08-09,Data Science,Weekday,120,68,58,64,96,3.4,35,Placed,6,56.67,1097955.0
+1492,Student_492,Male,Chennai,2024-08-13,Data Analytics,Weekday,120,74,87,81,80,2.3,15,Placed,8,61.67,1155121.0
+1493,Student_493,Male,Mumbai,2024-02-22,Data Analytics,Weekday,120,80,84,47,83,3.7,32,Placed,8,66.67,323834.0
+1494,Student_494,Female,Delhi,2024-12-20,Generative AI,Weekday,120,94,75,88,88,3.9,36,Placed,8,78.33,596618.0
+1495,Student_495,Male,Pune,2024-12-07,AI & ML,Weekend,120,61,69,77,52,4.1,9,Placed,8,50.83,867354.0
+1496,Student_496,Male,Hyderabad,2024-12-29,Data Science,Weekday,120,86,94,97,57,3.1,14,Placed,7,71.67,572544.0
+1497,Student_497,Male,Hyderabad,2024-10-06,Generative AI,Weekday,120,61,88,53,72,3.7,28,Placed,5,50.83,834633.0
+1498,Student_498,Female,Bangalore,2024-03-21,Data Analytics,Weekday,120,94,94,53,63,3.4,39,Placed,7,78.33,333896.0
+1499,Student_499,Male,Mumbai,2024-07-20,Data Science,Weekday,120,77,72,48,76,,27,Placed,8,64.17,778646.0
+1500,Student_500,Female,Pune,2024-06-06,AI & ML,Weekday,120,73,57,79,78,3.8,21,Placed,7,60.83,1115331.0
+1452,Student_452,Female,Mumbai,2024-03-07,Generative AI,Weekday,120,68,84,84,58,2.2,19,Not Placed,8,56.67,
+1276,Student_276,Female,Hyderabad,2024-10-15,Generative AI,Weekday,120,95,92,81,91,3.2,16,Not Placed,8,79.17,
+1210,Student_210,Male,Bangalore,2024-04-04,AI & ML,Weekday,120,75,40,84,77,2.4,19,Placed,5,62.5,750043.0
+1178,Student_178,Male,Delhi,2024-01-20,Generative AI,Weekday,120,80,97,92,66,4.7,33,Placed,5,66.67,890611.0
+1397,Student_397,Female,Mumbai,2024-05-27,Generative AI,Weekend,120,101,66,83,66,3.6,25,Placed,7,84.17,1003022.0
